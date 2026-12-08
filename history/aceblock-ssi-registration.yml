@@ -1,7 +1,7 @@
 url: $ACEBLOCK_SSI_REGISTRATION
-status: up
-code: 200
-responseTime: 656
-lastUpdated: 2026-12-07T03:53:49.694Z
+status: down
+code: 503
+responseTime: 20533
+lastUpdated: 2026-12-08T00:06:21.610Z
 startTime: 2023-03-07T14:09:05.000Z
 generator: Upptime <https://github.com/upptime/upptime>
